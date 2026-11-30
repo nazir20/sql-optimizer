@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: sql_optimizer
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/${YOUR_DATABASE_NAME}
+    username: ${YOUR_USERNAME}
+    password: ${YOUR_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: ${YOUR_PORT}
