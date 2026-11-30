@@ -13,6 +13,13 @@ spring:
         dialect: org.hibernate.dialect.PostgreSQLDialect
     hibernate:
       ddl-auto: update
+  ai:
+    openai:
+      base-url: https://chat.kiconnect.nrw/api/v1
+      api-key: ${KI_CONNECT_API_KEY}
+      chat:
+        options:
+          model: gpt-5.4-mini
 
 server:
   port: ${YOUR_PORT}
