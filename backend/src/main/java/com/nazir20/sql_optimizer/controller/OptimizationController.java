@@ -6,14 +6,12 @@ import com.nazir20.sql_optimizer.service.OptimizationService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/optimizer")
 @RequiredArgsConstructor
+@CrossOrigin
 public class OptimizationController {
 
     private final OptimizationService optimizationService;
